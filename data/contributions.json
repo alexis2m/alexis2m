@@ -1,22 +1,22 @@
 {
   "username": "alexis2m",
-  "generated_at": "2026-12-28T06:39:31Z",
+  "generated_at": "2026-12-29T06:30:51Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-29"
+  },
+  "total_contributions": 4879,
+  "active_days": 331,
+  "avg_per_active_day": 14.7,
+  "current_streak": {
+    "length": 162,
+    "start": "2026-07-20",
     "end": "2026-12-28"
   },
-  "total_contributions": 4878,
-  "active_days": 330,
-  "avg_per_active_day": 14.8,
-  "current_streak": {
-    "length": 161,
-    "start": "2026-07-20",
-    "end": "2026-12-27"
-  },
   "longest_streak": {
-    "length": 161,
+    "length": 162,
     "start": "2026-07-20",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "best_day": {
     "date": "2026-10-22",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 397
+      "total": 398
     }
   ],
   "days": [
@@ -1539,6 +1539,10 @@
     },
     {
       "date": "2026-12-28",
+      "count": 1
+    },
+    {
+      "date": "2026-12-29",
       "count": 0
     }
   ]
